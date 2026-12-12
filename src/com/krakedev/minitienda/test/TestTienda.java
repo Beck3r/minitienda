@@ -37,6 +37,8 @@ public class TestTienda {
 		tiendita.vender(cli, pro2, 1);
 //		System.out.println("VENDER 1 MOUSE MAS (PRUEBA PERSONAL)");
 //		tiendita.vender(cli, pro2, 2);
+		System.out.println("STOCK FINAL" + "\nTeclados: " +pro.getStock()+ 
+				"\nMouse: "+ pro2.getStock());
 		tiendita.consultarTotalVendido();
 		
 	}
