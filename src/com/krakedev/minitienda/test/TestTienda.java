@@ -10,16 +10,33 @@ public class TestTienda {
 		// TODO Auto-generated method stub
 		Cliente cli = new Cliente("Ana", "Av. Central","123");
 		cli.mostrarDatos();
-		
-		Producto pro = new Producto("Saco de Arroz", 20.00,8);
+		System.out.println("");
+		System.out.println("PRODUCTOS");
+		Producto pro = new Producto("Teclado", 20.00,8);
+		Producto pro2 = new Producto("Mouse", 10.00,4);
+		System.out.println("");
+		System.out.println("CALCULAR DESCUENTO");
 		System.out.println(pro.calcularPrecioConDescuento(10));
+		System.out.println("PRECIO SIGUE IGUAL");
 		System.out.println(pro.getPrecio());
-		System.out.println(pro.hayStock(2));
-		System.out.println(pro.hayStock(10));
-		System.out.println(pro.calcularPrecioConDescuento(120));
+//		System.out.println(pro.hayStock(2));
+//		System.out.println(pro.hayStock(10));
+//		System.out.println(pro.calcularPrecioConDescuento(120));
+		
+		System.out.println("");
+		System.out.println("");
 		
 		Tienda tiendita = new Tienda();
-		tiendita.vender(cli, pro, 5);
+		System.out.println("");
+		
+		System.out.println("VENDER 2 TECLADOS");
+		tiendita.vender(cli, pro, 2);
+		System.out.println("VENDER 10 TECLADOS");
+		tiendita.vender(cli, pro, 10);
+		System.out.println("VENDER 1 MOUSE");
+		tiendita.vender(cli, pro2, 1);
+//		System.out.println("VENDER 1 MOUSE MAS (PRUEBA PERSONAL)");
+//		tiendita.vender(cli, pro2, 2);
 		tiendita.consultarTotalVendido();
 		
 	}

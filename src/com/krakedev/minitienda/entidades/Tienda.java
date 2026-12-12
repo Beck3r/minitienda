@@ -8,10 +8,11 @@ public class Tienda {
 	}
 	
 	public boolean vender(Cliente cliente, Producto producto, int cantidad) {
-		totalVendido=0;
-		System.out.println("LA VENTA NO SE PUDO COMPLETAR, REVISAR STOCK");
-		System.out.println(producto.getStock() + " unidades");
+		//totalVendido=0;
+		
 		if(producto.hayStock(cantidad) == false) {
+			System.out.println("LA VENTA NO SE PUDO COMPLETAR, REVISAR STOCK");
+			System.out.println(producto.getStock() + " unidades");
 			return false;
 		}else {
 			producto.setStock(producto.getStock()-cantidad);
