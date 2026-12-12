@@ -2,6 +2,7 @@ package com.krakedev.minitienda.test;
 
 import com.krakedev.minitienda.entidades.Cliente;
 import com.krakedev.minitienda.entidades.Producto;
+import com.krakedev.minitienda.entidades.Tienda;
 
 public class TestTienda {
 
@@ -17,6 +18,9 @@ public class TestTienda {
 		System.out.println(pro.hayStock(10));
 		System.out.println(pro.calcularPrecioConDescuento(120));
 		
+		Tienda tiendita = new Tienda();
+		tiendita.vender(cli, pro, 5);
+		tiendita.consultarTotalVendido();
 		
 	}
 
